@@ -1,0 +1,34 @@
+Fetching RELIANCE.NS...
+  ✗ Error: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "historical_prices_symbol_dt_key"
+DETAIL:  Key (symbol, dt)=(RELIANCE.NS, 2025-09-28 18:30:00) already exists.
+
+[SQL: INSERT INTO historical_prices (symbol, dt, open, high, low, close, volume, source, created_at) VALUES (%(symbol)s, %(dt)s, %(open)s, %(high)s, %(low)s, %(close)s, %(volume)s, %(source)s, %(created_at)s) RETURNING historical_prices.id]
+[parameters: {'symbol': 'RELIANCE.NS', 'dt': datetime.datetime(2025, 9, 29, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='Asia/Kolkata')), 'open': 1381.5999755859375, 'high': 1389.0, 'low': 1368.0, 'close': 1372.800048828125, 'volume': 14231999, 'source': 'yfinance', 'created_at': datetime.datetime(2026, 3, 26, 10, 25, 26, 687805)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Fetching TCS.NS...
+  ✗ Error: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "historical_prices_symbol_dt_key"
+DETAIL:  Key (symbol, dt)=(TCS.NS, 2025-09-28 18:30:00) already exists.
+
+[SQL: INSERT INTO historical_prices (symbol, dt, open, high, low, close, volume, source, created_at) VALUES (%(symbol)s, %(dt)s, %(open)s, %(high)s, %(low)s, %(close)s, %(volume)s, %(source)s, %(created_at)s) RETURNING historical_prices.id]
+[parameters: {'symbol': 'TCS.NS', 'dt': datetime.datetime(2025, 9, 29, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='Asia/Kolkata')), 'open': 2853.2947314486933, 'high': 2866.3087778304835, 'low': 2831.7678164651984, 'close': 2833.82275390625, 'volume': 3110035, 'source': 'yfinance', 'created_at': datetime.datetime(2026, 3, 26, 10, 25, 27, 117398)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Fetching INFY.NS...
+  ✗ Error: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "historical_prices_symbol_dt_key"
+DETAIL:  Key (symbol, dt)=(INFY.NS, 2025-09-28 18:30:00) already exists.
+
+[SQL: INSERT INTO historical_prices (symbol, dt, open, high, low, close, volume, source, created_at) VALUES (%(symbol)s, %(dt)s, %(open)s, %(high)s, %(low)s, %(close)s, %(volume)s, %(source)s, %(created_at)s) RETURNING historical_prices.id]
+[parameters: {'symbol': 'INFY.NS', 'dt': datetime.datetime(2025, 9, 29, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='Asia/Kolkata')), 'open': 1437.9860786678707, 'high': 1442.9106885263222, 'low': 1414.8404123331482, 'close': 1420.060546875, 'volume': 10513117, 'source': 'yfinance', 'created_at': datetime.datetime(2026, 3, 26, 10, 25, 27, 566796)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Fetching HDFCBANK.NS...
+  ✗ Error: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(psycopg2.errors.UniqueViolation) duplicate key value violates unique constraint "historical_prices_symbol_dt_key"
+DETAIL:  Key (symbol, dt)=(HDFCBANK.NS, 2025-09-28 18:30:00) already exists.
+
+[SQL: INSERT INTO historical_prices (symbol, dt, open, high, low, close, volume, source, created_at) VALUES (%(symbol)s, %(dt)s, %(open)s, %(high)s, %(low)s, %(close)s, %(volume)s, %(source)s, %(created_at)s) RETURNING historical_prices.id]
+[parameters: {'symbol': 'HDFCBANK.NS', 'dt': datetime.datetime(2025, 9, 29, 0, 0, tzinfo=zoneinfo.ZoneInfo(key='Asia/Kolkata')), 'open': 946.0499877929688, 'high': 956.7999877929688, 'low': 939.0999755859375, 'close': 950.2999877929688, 'volume': 32398179, 'source': 'yfinance', 'created_at': datetime.datetime(2026, 3, 26, 10, 25, 27, 995401)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+Done! Test stocks data fetched successfully.
